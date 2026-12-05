@@ -11,7 +11,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Erdbeben verschüttet',de,Impacts,#a89216,#a89216,1,0.070258866763539
 'Erdbeben Rettungsarbeiten',de,Mitigation,#9e3215,#b55035,1,0.0583000432925997
 'Erdbeben Verletzte',de,Impacts,#a89216,#87830f,1,0.0521154437233807
-'Erdbeben Hilfsgüter',de,Mitigation,#9e3215,#802d16,1,0.04456719947248288
+'Erdbeben Hilfsgüter',de,Mitigation,#9e3215,#802d16,1,0.0445671994724828
 'Erdbeben Überlebende',de,Mitigation,#9e3215,#9e3215,1,0.0281442850291675
 'Erdbeben Verwerfung',de,Causes,#679e2c,#7db344,1,0.0264408984546009
 'Erdbeben Trümmer',de,Impacts,#a89216,#a89216,1,0.0232635717377635
@@ -20,4 +20,4 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Erdbeben Plattengrenze',de,Causes,#679e2c,#61b00c,1,0.0024693105270748
 'Schwarmbeben',de,Hazard,#4287f5,#3b4a63,1,0.0006450354662225
 'Erdbeben Scherzone',de,Causes,#679e2c,#7db344,1,2.331149166496177e-06
-'Erdbeben Platten Tektonik',de,Causes,#679e2c,#477515,1,6.841302024002705e-10
+'Erdbeben Platten Tektonik',de,Causes,#679e2c,#477515,1,5.815106720402299e-10
